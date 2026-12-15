@@ -99,3 +99,10 @@ Have a bug report, a CPU/GPU/SLI setup you want added, or want to vote on future
 ## 📄 License
 
 This project is open-source and released under the **MIT License** — see the [LICENSE](LICENSE) file for full details.
+
+---
+
+## ⚠️ Windows Smart App Control / SmartScreen Note
+
+Because **Lightning Game** is a free, community-driven open-source project without a paid commercial code-signing certificate, **Windows Smart App Control** or **SmartScreen** may block the standalone `.exe` release. If Smart App Control is enabled on your PC, simply clone the repository and run directly from source using `python main.py` (100% transparent and unrestricted).
+
