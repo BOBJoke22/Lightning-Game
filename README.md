@@ -92,7 +92,7 @@ Most gaming "boosters" run heavy background overlays, eat 5%–15% CPU while idl
 
 Have a bug report, a CPU/GPU/SLI setup you want added, or want to vote on future features (including our **Community Poll on a Built-In Real-Time Anti-Virus with Gaming Mode**)?  
 
-👉 **[Submit Feedback & Vote on the Lightning Game Google Form](https://google.com)** *(Click **Tour & Feedback** inside the app anytime!)*
+👉 **[Submit Feedback & Vote on the Lightning Game Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeMrxN59mTWqMJh4yBTsfcZWfOlIa5VoIsD__jGJ9vox3kbNA/viewform?usp=dialog)** *(Click **Tour & Feedback** inside the app anytime!)*
 
 ---
 
